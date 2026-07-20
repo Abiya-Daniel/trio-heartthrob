@@ -1,75 +1,169 @@
-# HEARTTHROB 🎯
+# ❤️ HEARTTHROB
 
+*A fun and interactive web application that calculates a playful "Love Percentage" based on two names, featuring animated visuals, background music, and an engaging user experience.*
 
-## Basic Details
-### Team Name: TRIO
+---
 
+# 👥 Team TRIO
 
-### Team Members
-- Member 1: ANJANA.S - COLLEGE OF ENGINEERING PERUMON
-- Member 2: ABIYA DANIEL - COLLEGE OF ENGINEERING PERUMON
-- Member 3: ANAHA.S - COLLEGE OF ENGINEERING PERUMON
+| Member | Institution | Contribution |
+|--------|-------------|--------------|
+| **Anjana S** | College of Engineering Perumon | Welcome Screen |
+| **Abiya Daniel** | College of Engineering Perumon | Animated Heart Popup |
+| **Anaha S** | College of Engineering Perumon | Soulmate Matching |
 
-### Hosted Project Link
+---
+
+# 🌐 Live Demo
+
+🔗 **Project Link:**  
 https://editor.p5js.org/athulvaliyathovala/full/bsi_cqWBg
 
-### Project Description
-This project combines interactive name inputs and a pulsating heart animation to calculate and display a fun "love percentage" based on the names entered by the user. It brings a whimsical, personalized experience, enhanced with background music and a candyhouse font.
-
-### The Problem Statement
-Ever wondered how much you "love" someone based solely on your names? This project solves the age-old problem of calculating love through random name-based algorithms, turning it into a fun and playful activity!
-
-### The Solution
-We're solving it with a pulsating heart that shows your love percentage based on your names. The heart beats to the rhythm of the names you type, all while background music plays to set the mood. Add a sprinkle of fun, and you've got the perfect love calculator!
-
-## Technical Details
-### Technologies/Components Used
-For Software:
-- **Languages used**: JavaScript
-- **Frameworks used**: p5.js
-- **Libraries used**: p5.js (for interactive graphics)
-- **Tools used**: Text Editor (VS Code, Sublime Text), Web Browser, Sound Files for music
 ---
 
-### Implementation
-# 1. Install p5.js library
-Open the HTML file in your web browser for immediate testing or use a local server.
+# 📖 Project Description
 
-# Run
-1. Open the index.html file directly in your browser to view and interact with the project.
-2. For local development, open the project in your browser with a server (for instance, using the live server plugin in VS Code).
+**HEARTTHROB** is a fun and interactive web application that combines personalized name inputs with a pulsating heart animation to generate a playful **Love Percentage**. The application creates an engaging experience with smooth animations, background music, and a unique visual style.
 
-### Project Documentation
-For Software:
-This markdown should give you a clean structure for hardware and software implementation, as well as installation and running steps for your project.
+---
 
-# Screenshots 
-*WELCOME SCREEN TO INTRODUCE THE APP*
-![Screenshot 2025-02-09 093422](https://github.com/user-attachments/assets/43eb5c0e-790c-4cd7-bde3-d483328dfd3d)
+# 🎯 Problem Statement
 
-*HEART POP UP TO MEASURING THEIR PERCENTAGE *
-![Screenshot 2025-02-09 092916](https://github.com/user-attachments/assets/7ca0688d-b4bc-448c-a6aa-65fea95e67e6)
+People often enjoy fun ways to interact with friends and loved ones. This project brings a lighthearted experience by generating a random "Love Percentage" based on the names entered by the user.
 
-*MATCHING THEIR SOULMATES*
-![Screenshot 2025-02-09 092905](https://github.com/user-attachments/assets/c3ff880d-285a-46e9-9d0b-6e1ebaba9aac)
+---
 
-# Build Photos
-![WhatsApp Image 2025-02-09 at 11 07 02 AM](https://github.com/user-attachments/assets/fbe79188-ddd9-460a-87d2-ae792b733052)
-*STARTING WITH NO IDEA WHAT TO DO WHAT NOT TO DO*
+# 💡 Solution
 
-[2025-02-09 (1)](https://github.com/user-attachments/assets/5e20a747-65e3-42c9-a40d-39c2b789b4fa)
-*UNEXPECTED OUTPUT WITH NICE MEMORIES AND GETTING KNOWLEGE ON NEW THINGS*
+Our application provides an entertaining experience by:
 
-### Project Demo
-# Video
+- ❤️ Accepting two names as input
+- 💓 Displaying a pulsating animated heart
+- 📊 Generating a random love percentage
+- 🎵 Playing background music
+- 🎨 Providing an attractive and interactive interface
+
+---
+
+# 🛠️ Technologies Used
+
+## Software
+
+| Category | Technology |
+|----------|------------|
+| Language | JavaScript |
+| Framework | p5.js |
+| Library | p5.js |
+| Editor | VS Code / Sublime Text |
+| Browser | Google Chrome / Edge |
+| Media | Audio Files |
+
+---
+
+# 🚀 Getting Started
+
+## Prerequisites
+
+- Modern Web Browser
+- p5.js Library
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/heartthrob.git
+```
+
+Open the project folder.
+
+## Run the Project
+
+Simply open the `index.html` file in your browser.
+
+**OR**
+
+Use **Live Server** in Visual Studio Code for a better development experience.
+
+---
+
+# 📸 Screenshots
+
+## 🏠 Welcome Screen
+
+*Introduction screen of the application.*
+
+![Welcome Screen](https://github.com/user-attachments/assets/43eb5c0e-790c-4cd7-bde3-d483328dfd3d)
+
+---
+
+## ❤️ Love Percentage
+
+*Animated heart displaying the calculated love percentage.*
+
+![Heart Animation](https://github.com/user-attachments/assets/7ca0688d-b4bc-448c-a6aa-65fea95e67e6)
+
+---
+
+## 💕 Soulmate Matching
+
+*Displays the final matching result.*
+
+![Soulmate Matching](https://github.com/user-attachments/assets/c3ff880d-285a-46e9-9d0b-6e1ebaba9aac)
+
+---
+
+# 📷 Development Journey
+
+## 💭 The Beginning
+
+*Starting with no idea, exploring new concepts, and building something fun together.*
+
+![Beginning](https://github.com/user-attachments/assets/fbe79188-ddd9-460a-87d2-ae792b733052)
+
+---
+
+## 🚀 Final Outcome
+
+*Unexpected results, memorable moments, teamwork, and learning throughout the hackathon.*
+
+![Development](https://github.com/user-attachments/assets/5e20a747-65e3-42c9-a40d-39c2b789b4fa)
+
+---
+
+# 🎥 Project Demo
+
+📹 **Demo Video**
+
 https://drive.google.com/file/d/1QFORo2uYLKTfPZi4ilONOSfjKKGDB661/view?usp=drivesdk
 
-*THIS SHOWS HOW OUR IDEA WORKS*
-
-## Team Contributions
-- ANJANA.S: WELCOME 
-- ANAHA.S: MATCHING UP
-- ABIYA DANIEL: POP UP HEART
+*A walkthrough demonstrating the complete functionality of the project.*
 
 ---
-Made with ❤️ at TinkerHub
+
+# 📌 Key Features
+
+- ❤️ Interactive Love Calculator
+- 💓 Animated Heart Visualization
+- 🎵 Background Music
+- 🎨 Attractive User Interface
+- 📱 Simple and Easy to Use
+- ⚡ Fast and Lightweight
+
+---
+
+# 👨‍💻 Team Contributions
+
+| Member | Contribution |
+|---------|--------------|
+| **Anjana S** | Designed and implemented the Welcome Screen |
+| **Abiya Daniel** | Developed the Animated Heart Popup and Love Percentage Display |
+| **Anaha S** | Implemented the Soulmate Matching Interface |
+
+---
+
+<div align="center">
+
+### ❤️ Made with passion at **TinkerHub**
+
+</div>
